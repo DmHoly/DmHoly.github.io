@@ -1,5 +1,5 @@
 ---
-title: Optique et FDTD : mémo
+title: "Optique et FDTD : mémo"
 category: Simulation
 date: 2026-12-05
 draft: true

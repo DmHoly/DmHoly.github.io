@@ -1,5 +1,5 @@
 ---
-title: PINNs : ce que j'en retiens
+title: "PINNs : ce que j'en retiens"
 category: Simulation
 date: 2026-12-05
 draft: true
