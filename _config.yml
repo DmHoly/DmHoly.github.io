@@ -1,0 +1,10 @@
+title: Wiki
+description: Notes techniques de Mehdi
+theme: minima
+collections:
+  notes:
+    output: true
+    permalink: /:name/
+defaults:
+  - scope: {path: "", type: notes}
+    values: {layout: post}
