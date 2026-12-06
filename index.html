@@ -4,28 +4,36 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Wiki · Mehdi</title>
-<meta name="description" content="Notes techniques de Mehdi">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%230F766E'/%3E%3Cpath d='M9 10h14M9 16h14M9 22h8' stroke='white' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
+<meta name="description" content="Notes techniques de Mehdi : simulation, données, méthode.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231E293B'/%3E%3Cpath d='M9 10h14M9 16h14M9 22h8' stroke='%2360A5FA' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="assets/style.css">
 <script>document.documentElement.dataset.mode = localStorage.getItem('mode') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');</script>
 </head>
 <body>
+<div id="progress" aria-hidden="true"></div>
+<a class="skip" href="#view">Aller au contenu</a>
 <div class="app">
-  <aside class="side" id="side">
-    <a class="brand" href="#/"><span class="mark"><svg class="i" viewBox="0 0 24 24"><path d="M5 7h14M5 12h14M5 17h8"/></svg></span><span>Wiki</span></a>
-    <div class="search"><svg class="i" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="Rechercher…" autocomplete="off" aria-label="Rechercher"><kbd>/</kbd></div>
+  <aside class="side" id="side" aria-label="Navigation">
+    <a class="brand" href="#/"><span class="mark" aria-hidden="true">W</span><span>Wiki<small>notes techniques</small></span></a>
+    <button class="find" id="open-search" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Rechercher</span><kbd>Ctrl K</kbd></button>
     <nav id="nav" aria-label="Notes"></nav>
     <div class="side-foot">
-      <a href="https://github.com/DmHoly" target="_blank" rel="noopener">GitHub</a>
-      <button id="mode" class="icon" aria-label="Changer de thème" title="Thème"><svg class="i" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg></button>
+      <a href="https://github.com/DmHoly" target="_blank" rel="noopener">GitHub ↗</a>
+      <button id="mode" class="icon" type="button" aria-label="Changer de thème"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg></button>
     </div>
   </aside>
   <div class="scrim" id="scrim"></div>
   <main class="main">
-    <header class="top"><button id="menu" class="icon" aria-label="Menu"><svg class="i" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button><span class="crumb" id="crumb"></span></header>
+    <header class="top"><button id="menu" class="icon" type="button" aria-label="Ouvrir le menu"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button><span class="crumb" id="crumb">Wiki</span><button id="open-search2" class="icon" type="button" aria-label="Rechercher"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button></header>
     <div id="view" class="view" tabindex="-1"></div>
   </main>
 </div>
+<dialog id="palette" aria-label="Recherche">
+  <form method="dialog"><div class="pal-in"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="Rechercher une note…" autocomplete="off" aria-label="Rechercher une note"><kbd>Échap</kbd></div></form>
+  <ul id="results" role="listbox"></ul>
+</dialog>
 <script src="assets/app.js"></script>
 </body>
 </html>
