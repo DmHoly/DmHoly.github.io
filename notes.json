@@ -1,0 +1,74 @@
+[
+ {
+  "id": "ajouter-une-note",
+  "title": "Ajouter une note",
+  "category": "Méthode",
+  "date": "2026-12-05",
+  "draft": false,
+  "body": "Une note, c'est un fichier Markdown dans `_notes/` avec un en-tête :\n\n```yaml\n---\ntitle: Le titre\ncategory: Simulation\ndate: 2026-12-05\ndraft: true   # à retirer quand la note est écrite\n---\n```\n\nLa catégorie range la note dans l'index. Les notes marquées `draft` s'affichent en grisé avec la mention « à écrire »."
+ },
+ {
+  "id": "api-fastapi",
+  "title": "Exposer un outil avec FastAPI",
+  "category": "Data ops",
+  "date": "2026-12-05",
+  "draft": true,
+  "body": "*À écrire.*\n\n## Plan\n- Squelette d'application\n- Découpage en modules\n- Tests de l'API\n- Déploiement simple"
+ },
+ {
+  "id": "claude-code-workflow",
+  "title": "Travailler avec Claude Code",
+  "category": "Méthode",
+  "date": "2026-12-05",
+  "draft": true,
+  "body": "*À écrire.*\n\n## Plan\n- Comment je cadre une tâche\n- Ce que je relis toujours\n- Tests et garde-fous\n- Ce qui a mal tourné"
+ },
+ {
+  "id": "etl-et-donnees",
+  "title": "ETL et gros jeux de données",
+  "category": "Data ops",
+  "date": "2026-12-05",
+  "draft": true,
+  "body": "*À écrire.*\n\n## Plan\n- Structurer un pipeline\n- SQL, SQLite, DuckDB : quoi pour quoi\n- Valider les données en entrée\n- Tests"
+ },
+ {
+  "id": "evaluer-un-modele",
+  "title": "Évaluer un modèle sans se mentir",
+  "category": "Machine learning",
+  "date": "2026-12-05",
+  "draft": true,
+  "body": "*À écrire.*\n\n## Plan\n- Choisir la métrique\n- Baseline naïve\n- Incertitude des résultats\n- Erreurs classiques que j'ai faites"
+ },
+ {
+  "id": "optique-fdtd",
+  "title": "Optique et FDTD : mémo",
+  "category": "Simulation",
+  "date": "2026-12-05",
+  "draft": true,
+  "body": "*À écrire.*\n\n## Plan\n- Mise en place d'une simulation\n- Conditions aux limites, sources, monitors\n- Temps de calcul et ordres de grandeur\n- Vérifier un résultat"
+ },
+ {
+  "id": "pinns",
+  "title": "PINNs : ce que j'en retiens",
+  "category": "Simulation",
+  "date": "2026-12-05",
+  "draft": true,
+  "body": "*À écrire.*\n\n## Plan\n- Principe en quelques lignes\n- Quand ça marche, quand ça ne marche pas\n- Choix de la fonction de coût\n- Comparaison avec une méthode classique"
+ },
+ {
+  "id": "pipeline-sklearn",
+  "title": "Pipeline scikit-learn propre",
+  "category": "Machine learning",
+  "date": "2026-12-05",
+  "draft": true,
+  "body": "*À écrire.*\n\n## Plan\n- Prétraitement, split, validation croisée\n- Éviter les fuites de données\n- Comparer des modèles honnêtement\n- Gabarit réutilisable"
+ },
+ {
+  "id": "tcad-semiconducteurs",
+  "title": "TCAD semi-conducteurs : mémo",
+  "category": "Simulation",
+  "date": "2026-12-05",
+  "draft": true,
+  "body": "*À écrire.*\n\n## Plan\n- Maillage et convergence : ce qui marche\n- Modèles physiques utilisés et pourquoi\n- Pièges classiques\n- Fichiers d'exemple"
+ }
+]
